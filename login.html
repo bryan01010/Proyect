@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input { margin: 10px 0; display: block; }
+    .error { color: red; font-weight: bold; }
+    .success { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <form action="login.php" method="POST">
+    <h2>Login</h2>
+    <input type="text" name="username" placeholder="Username" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+
+    <!-- Feedback message area -->
+    <div id="feedback"></div>
+  </form>
+
+  <script>
+    // Grab the feedback div
+    const feedback = document.getElementById("feedback");
+
+    // Check whether query string is (?error= or ?success=)
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.has("error")) {
+      feedback.textContent = params.get("error");
+      feedback.className = "error";
+    } else if (params.has("success")) {
+      feedback.textContent = params.get("success");
+      feedback.className = "success";
+    }
+  </script>
+
+</body>
+</html>

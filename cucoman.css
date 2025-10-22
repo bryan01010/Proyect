@@ -1,0 +1,136 @@
+body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #ece9e9;
+        }
+
+        header { 
+            display: flex; 
+            flex-wrap: wrap;
+            align-items: center; 
+            background: #c8d9db; 
+            padding: 10px 20px; 
+        }
+
+        .logo { 
+            height: 60px; 
+            margin-right: 20px; 
+        }
+
+        .search-bar { 
+            flex: 1; 
+            min-width: 200px;
+        }
+
+        .search-bar input[type="text"] { 
+            width: 80%; 
+            padding: 8px; 
+            border-radius: 4px;
+            border: 1px solid #b2dfdb;
+            margin-right: 5px;
+        }
+
+        .search-bar button {
+            padding: 8px 16px;
+            background: #00796b;
+            color: #d3cece;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        nav { 
+            background: #00796b; 
+        }
+
+        nav ul { 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            display: flex; 
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav li { 
+            margin: 15px; 
+        }
+
+        nav a { 
+            color: #fff; 
+            text-decoration: none; 
+            font-weight: bold; 
+            display: block;
+            padding: 16px 0;
+        }
+
+        .container { 
+            display: flex; 
+            flex-wrap: wrap;
+            padding: 20px; 
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .info { 
+            flex: 2; 
+            margin-right: 30px; 
+            min-width: 260px;
+            text-align: left;
+            font-size: 1.1rem;
+        }
+
+        .sidebar { 
+            flex: 1; 
+            background: #99e9dc; 
+            padding: 20px; 
+            border-radius: 8px; 
+            min-width: 220px;
+            margin-top: 70px;
+        }
+
+        footer { 
+            background: #004d40; 
+            color: #fff; 
+            text-align: center; 
+            padding: 15px 0; 
+            margin-top: 30px; 
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                padding: 10px;
+            }
+            .info {
+                margin-right: 0;
+            }
+            .sidebar {
+                margin-top: 20px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 10px;
+            }
+            .logo {
+                margin-bottom: 10px;
+                margin-right: 0;
+            }
+            nav ul {
+                flex-direction: column;
+            }
+            nav li {
+                margin: 0 0 5px 0;
+            }
+            .container {
+                padding: 5px;
+            }
+            .sidebar {
+                padding: 10px;
+            }
+        }
